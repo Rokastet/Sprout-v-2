@@ -1,0 +1,6 @@
+{
+  "name": "Sprout",
+  "description": "Интеллектуальная система формирования полезных навыков и психологической адаптации с эргономичным дизайном и ИИ-поддержкой Gemini",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
